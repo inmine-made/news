@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Editorial Archive | 신문 사설 아카이브</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header class="fade-in">
+            <div class="logo">EDITORIALS</div>
+            <nav>
+                <!-- Optional Nav items could go here -->
+            </nav>
+        </header>
+
+        <!-- Initial Menu Screen -->
+        <section id="menu-section" class="fade-in">
+            <h1 class="hero-title">In-Depth Perspectives<br>On Current Affairs</h1>
+            <p class="hero-subtitle">
+                10개의 엄선된 신문 사설을 통해 사회의 흐름을 읽으세요.<br>
+                다양한 관점과 심도 있는 분석을 제공합니다.
+            </p>
+            <div class="button-group">
+                <a href="#" id="start-search-btn" class="btn-large">신문 사설 검색하기</a>
+                <a href="https://news.naver.com/opinion/home" target="_blank" class="btn-large btn-secondary">네이버 사설 홈
+                    바로가기</a>
+            </div>
+        </section>
+
+        <!-- Search Screen (Hidden initially) -->
+        <section id="search-section">
+            <div class="search-header">
+                <h2>Search Archives</h2>
+                <p style="color: var(--text-secondary); margin-top: 0.5rem;">원하는 조건으로 사설을 검색하세요.</p>
+            </div>
+
+            <div class="search-tabs">
+                <button class="tab-btn active" data-type="all">전체 (All)</button>
+                <button class="tab-btn" data-type="author">작성자 (Author)</button>
+                <button class="tab-btn" data-type="background">배경 (Background)</button>
+                <button class="tab-btn" data-type="keyword">키워드 (Keyword)</button>
+                <button class="tab-btn" data-type="fact">사실 정보 (Fact)</button>
+            </div>
+
+            <div class="search-bar-container">
+                <input type="text" id="search-input" class="search-input" placeholder="전체 텍스트 검색...">
+            </div>
+
+            <div id="results-grid" class="results-grid">
+                <!-- Cards will be injected here via JS -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal for Full View -->
+    <div id="editorial-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body-content">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<readingmaterials xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:noNamespaceSchemaLocation="readingmaterial.xsd">
+
+
+<readingmaterial>
+    <title>광합성</title>
+    <author>이병기</author>
+    <structure>
+        <calss>320</calss>
+        <keyword>과학</keyword>
+    </structure>
+    <curriculum>중학교 과학</curriculum>
+</readingmaterial>
+
+<readingmaterial>
+    <title>물의 순환</title>
+    <author>박영희</author>
+    <structure>
+        <calss>321</calss>
+        <keyword>자연과학</keyword>
+    </structure>
+    <curriculum>중학교 과학</curriculum>
+</readingmaterial>
+
+<readingmaterial>
+    <title>삼국시대 역사</title>
+    <author>김철수</author>
+    <structure>
+        <calss>410</calss>
+        <keyword>사회과학</keyword>
+    </structure>
+    <curriculum>중학교 사회</curriculum>
+</readingmaterial>
+
+<readingmaterial>
+    <title>한국 문학사</title>
+    <author>정수진</author>
+    <structure>
+        <calss>210</calss>
+        <keyword>문학</keyword>
+    </structure>
+    <curriculum>중학교 국어</curriculum>
+</readingmaterial>
+
+<readingmaterial>
+    <title>수학의 기초</title>
+    <author>최동현</author>
+    <structure>
+        <calss>110</calss>
+        <keyword>수학</keyword>
+    </structure>
+    <curriculum>중학교 수학</curriculum>
+</readingmaterial>
+
+<readingmaterial>
+    <title>빛과 색</title>
+    <author>한지우</author>
+    <structure>
+        <calss>330</calss>
+        <keyword>과학</keyword>
+    </structure>
+    <curriculum>중학교 과학</curriculum>
+</readingmaterial>
+
+<readingmaterial>
+    <title>경제 원리</title>
+    <author>서민아</author>
+    <structure>
+        <calss>420</calss>
+        <keyword>사회과학</keyword>
+    </structure>
+    <curriculum>중학교 사회</curriculum>
+</readingmaterial>
+
+<readingmaterial>
+    <title>시와 감상</title>
+    <author>윤가은</author>
+    <structure>
+        <calss>220</calss>
+        <keyword>문학</keyword>
+    </structure>
+    <curriculum>중학교 국어</curriculum>
+</readingmaterial>
+
+<readingmaterial>
+    <title>지구와 환경</title>
+    <author>오세훈</author>
+    <structure>
+        <calss>350</calss>
+        <keyword>자연과학</keyword>
+    </structure>
+    <curriculum>중학교 과학</curriculum>
+</readingmaterial>
+
+<readingmaterial>
+    <title>프로그래밍 입문</title>
+    <author>장현우</author>
+    <structure>
+        <calss>120</calss>
+        <keyword>정보</keyword>
+    </structure>
+    <curriculum>중학교 정보</curriculum>
+</readingmaterial>
+
+</readingmaterials>
